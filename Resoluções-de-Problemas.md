@@ -1,0 +1,1 @@
+-- Abrir sempre o visual estudio e também o android studio como admin, pois o windows não aceita outra forma

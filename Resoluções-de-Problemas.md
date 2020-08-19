@@ -7,7 +7,7 @@
  Erro ao tentar fazer a roteirização
  error: Error: Unable to resolve module `@react-navigation/native` from `App.js`: @react-navigation/native could not be found within the project.
  Resolução: 
-   yarn add react-navigation-stack Pra instalar o pacote @react-navigation/stack
+   yarn add react-navigation-stack Pra instalar o pacote @react-navigation/stack</br>
    npm install react-navigation
    npm start -- --reset-cache
  

@@ -11,4 +11,15 @@
    npm install react-navigation
    npm start -- --reset-cache
  
+Performing npm start -- --reset-cache on its own did not do the trick for me.
+
+But performing the following did succeed:
+
+Delete node_modules & package-lock.json
+Delete app from phone
+run npm start -- --reset-cache
+run app
+
+O erro no @react-navigation/stack ainda não teve solução - Dicas no https://github.com/react-navigation/react-navigation/issues/6594
+
 ]

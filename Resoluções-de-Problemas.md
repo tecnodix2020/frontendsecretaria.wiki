@@ -25,4 +25,7 @@ O erro no @react-navigation/stack ainda não teve solução - Dicas no https://g
 Outra Dica - rm -r -fo $TMPDIR/metro-bundler-cache-* para excluir o bundler temporário do metro
 
 https://medium.com/@vnbnews.vn/reactnative-react-navigation-error-createstacknavigator-has-been-moved-to-f90deacbdba9 -- mais dicas-resolve a importação mas aparece erro de type
+
+Resolvido com o vídeo explicativo linkado na home do wiki
+
 ]

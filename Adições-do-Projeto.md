@@ -1,0 +1,1 @@
+yarn add react-native-orientation-locker -- para setar a orientação landscape ou horizontal
